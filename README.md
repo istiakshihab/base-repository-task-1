@@ -23,9 +23,7 @@ npm run dev
 
 - **React 19** + **Vite** with HMR
 - **Vitest** + **React Testing Library** + **jsdom** — test suite ready to go
-- **fake-indexeddb** — for testing IndexedDB-based features in jsdom
-- `src/words/answers.js` — daily answer pool for the Wordle task
-- `src/words/valid.js` — full valid-guess dictionary for the Wordle task
+- `src/data/seedRuns.js` — example runs for the Run Log task (dates are generated relative to today)
 - `src/__tests__/` — place test files here (or colocate as `<Component>.test.jsx`)
 
 ## Testing
